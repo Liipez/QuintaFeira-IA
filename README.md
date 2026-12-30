@@ -103,4 +103,4 @@ QuintaFeira: HTML é a linguagem de marcação usada para estruturar o conteúdo
 
 ## 👨‍💻 Autor
 
-**Luiz Felipe** · [GitHub](https://github.com/Liipez) · [LinkedIn](https://www.linkedin.com/in/luiz-felipe-rodrigues-gusm%C3%A3o-5462b234b)
+**Luiz Felipe** · [GitHub](https://github.com/Liipez) · [LinkedIn](https://www.linkedin.com/in/luiz-felipe-rodrigues-gusmao)
